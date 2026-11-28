@@ -1,3 +1,10 @@
-export { hitGate } from './lib/gates';
+export { hitGate,gateFraction,gateCrossing } from './lib/gates';
 export { sampleInterval,maxDuration } from './model/clock';
+export { rulesFor,penaltyChoices,defaultRules,sanctionAllowed } from './model/policy';
+export { evaluateLap,sanctionOptions } from './model/result';
+export { appendRuling,currentRuling,rulingHistory } from './model/referee';
+export { replayExcursions,reviewLap,liveResult } from './model/replay';
+export { readLaps,writeLaps,saveLap,deleteLap } from './lib/storage';
+export { CourseMonitor } from './model/excursions';
+export { LapSession } from './model/session-core';
 export { default as RaceClock } from './ui/RaceClock.vue';
